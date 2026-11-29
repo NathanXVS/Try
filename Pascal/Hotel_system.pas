@@ -57,8 +57,13 @@ begin
             readln(ni);
             f := p * r * ni;
             write('It cost '); textcolor(green); writeln(f, '$'); textcolor(white);
-            write('Are you sure? ');
-            readln(d);
+            while (true) do
+            begin
+                write('Are you sure? ');
+                readln(d);
+                if (d = 'Y') or (d = 'y') or (d = 'N') or (d = 'n') then
+                    break;
+            end;
             if (d = 'Y') or (d = 'y') then
             begin
                 clrscr;

@@ -4,7 +4,7 @@ const
     uc = 'John';
     pc = '12345678';
 label
-    a, mn, b, pr, w, bm;
+    a, mn, b, pr, w, bm, bl;
 var
     s: boolean;
     u, p, m, me, men: string;
@@ -95,8 +95,8 @@ begin
                 writeln('----------------------Shop Program----------------------');
                 writeln('========================================================');
                 writeln;
-                write('How many things you want to buy? ');
-                readln(t);
+                write('How many things you want to buy? '); textcolor(cyan);
+                readln(t); textcolor(white);
                 writeln;
                 for j := 1 to t do
                 begin
@@ -117,8 +117,13 @@ begin
                 writeln;
                 write('Total cost: $'); textcolor(lightgreen); writeln(ce:0:2); textcolor(white);
                 writeln('---------------------------');
-                write('Wanna do the shop again [Y/N]? ');
-                readln(k);
+                while (true) do
+                begin
+                    write('Wanna do the shop again [Y/N]? ');
+                    readln(k);
+                    if (k = 'Y') or (k = 'y') or (k = 'N') or (k = 'n') then
+                    break;
+                end;
                 if (k = 'Y') or (k = 'y') then
                 goto pr
                 else
@@ -146,7 +151,8 @@ begin
             writeln('======================================');
             writeln;
             writeln('[1] BMI');
-            writeln('[2] Exit');
+            writeln('[2] Blood Pressure');
+            writeln('[3] Exit');
             writeln('--------------------------------------');
             write('Insert menu: '); textcolor(cyan);
             readln(men); textcolor(white);
@@ -194,14 +200,29 @@ begin
                     writeln('Underweight'); textcolor(white);
                 end;
                 writeln('-----------------');
-                write('Wanna re-calculate BMI again [Y/N]? ');
-                readln(k);
+                while (true) do
+                begin
+                    write('Wanna re-calculate BMI again [Y/N]? ');
+                    readln(k);
+                    if (k = 'Y') or (k = 'y') or (k = 'N') or (k = 'n') then
+                    break;
+                end;
                 if (k = 'Y') or (k = 'y') then
                 goto bm
                 else
                 goto w;
             end;
             '2':
+            begin
+                bl:
+                clrscr;
+                writeln('======================================');
+                writeln('------------Blood Pressure------------');
+                writeln('======================================');
+                writeln;
+
+            end;
+            '3':
                 goto mn;
             else
             begin
