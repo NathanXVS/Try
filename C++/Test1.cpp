@@ -113,12 +113,41 @@
 //     return 0;
 // }
 
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int x = 5;
+//     cout<<(x > 3 && x < 10)<<endl;
+//     cout<<(x > 3 || x < 1)<<endl; //OR
+//     cout<<!(x < 1 && x > 2)<<endl; //NOT
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int x = 8;
+//     double y  = x;
+//     cout<<y; //int can be save in double but double cannot save in int
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     double x = 10.9;
+//     int y = static_cast<int>(x); //to make it into integer, delete the decimals
+//     cout<<x<<endl;
+//     cout<<y;
+//     return 0;
+// }
+
+//the same way as below
 #include <iostream>
 using namespace std;
 int main(){
-    int x = 5;
-    cout<<(x > 3 && x < 10)<<endl;
-    cout<<(x > 3 || x < 1)<<endl;
-    cout<<!(x < 1 && x > 2)<<endl;
+    double x = 10.9;
+    int y = (int) x;
+    cout<<y;
     return 0;
 }
