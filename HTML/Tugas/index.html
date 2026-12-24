@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cek PC Windows 10: layak ke Windows 11 atau pakai ulang</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>PC Windows 10 Anda masih bisa dipakai?</h1>
+<p>Dukungan Windows 10 berakhir pada 14 Oktober 2025. Masukkan spesifikasi PC Anda untuk mengetahui apakah bisa naik ke Windows 11, apa yang perlu diperbaiki, dan ke mana PC lama bisa dialihfungsikan.</p>
+</header>
+ 
+<div class="steps" role="tablist" aria-label="Langkah">
+<button role="tab" id="tab1" aria-selected="true" data-go="1">1. Isi spesifikasi</button>
+<button role="tab" id="tab2" aria-selected="false" data-go="2" disabled>2. Hasil kelayakan</button>
+<button role="tab" id="tab3" aria-selected="false" data-go="3" disabled>3. Pemindahan fungsi</button>
+</div>
+ 
+<section class="card" id="p1" aria-labelledby="tab1">
+<form id="f" novalidate onsubmit="return false">
+<fieldset><legend>Prosesor</legend>
+<div class="grid">
+<label>Arsitektur
+<select id="arch"><option value="">Pilih…</option><option value="64">64-bit</option><option value="32">32-bit</option></select></label>
+<label>Generasi prosesor
+<select id="gen"><option value="">Pilih…</option><option value="ok">Intel Core generasi 8 ke atas, atau AMD Ryzen 2000 ke atas</option><option value="old">Intel Core generasi 7 ke bawah, atau AMD sebelum Ryzen 2000</option><option value="unknown">Saya tidak tahu</option></select>
+<span class="hint">Windows 11 hanya mendukung prosesor dalam daftar resmi Microsoft.</span></label>
+<label>Jumlah inti <input id="cores" type="number" min="1" inputmode="numeric" placeholder="mis. 4"></label>
+<label>Kecepatan (GHz) <input id="ghz" type="number" min="0" step="0.1" inputmode="decimal" placeholder="mis. 2.4"></label>
+</div></fieldset>
+ 
+<fieldset><legend>Keamanan dan firmware</legend>
+<div class="grid">
+<label>Status TPM
+<select id="tpm"><option value="">Pilih…</option><option value="on">TPM 2.0 ada dan aktif</option><option value="off">TPM 2.0 ada tetapi nonaktif di BIOS/UEFI</option><option value="none">Hanya TPM 1.2, atau tidak ada TPM</option><option value="unknown">Saya tidak tahu</option></select></label>
+<label>Mode boot
+<select id="fw"><option value="">Pilih…</option><option value="uefi">UEFI</option><option value="convert">BIOS lama (legacy), tetapi mendukung UEFI</option><option value="none">BIOS lama, tidak mendukung UEFI</option></select></label>
+<label>Secure Boot
+<select id="sb"><option value="">Pilih…</option><option value="on">Aktif</option><option value="off">Tersedia tetapi nonaktif</option><option value="none">Tidak tersedia</option><option value="unknown">Saya tidak tahu</option></select></label>
+</div></fieldset>
+ 
+<fieldset><legend>Memori dan penyimpanan</legend>
+<div class="grid">
+<label>RAM (GB) <input id="ram" type="number" min="1" inputmode="numeric" placeholder="mis. 8"></label>
+<label>RAM bisa ditambah?
+<select id="ramUp"><option value="yes">Ya</option><option value="no">Tidak</option></select></label>
+<label>Kapasitas penyimpanan (GB) <input id="sto" type="number" min="1" inputmode="numeric" placeholder="mis. 256"></label>
+<label>Ruang bisa dilonggarkan atau diperluas?
+<select id="stoUp"><option value="yes">Ya</option><option value="no">Tidak</option></select></label>
+</div></fieldset>
+ 
+<fieldset><legend>Peran PC dan jumlahnya</legend>
+<div class="grid">
+<label>Peran PC saat ini
+<select id="role"><option value="">Pilih…</option><option value="office">Pekerjaan kantor dan dokumen</option><option value="web">Penjelajahan web dan media</option><option value="files">Penyimpanan dan berbagi berkas</option><option value="learn">Belajar, pelatihan, atau lab</option><option value="spare">Perangkat cadangan</option></select></label>
+<label>Jumlah PC dengan spesifikasi ini <input id="qty" type="number" min="1" value="1" inputmode="numeric"></label>
+<label>Jika ada yang perlu diperbaiki
+<select id="repair"><option value="yes">Saya mau memperbaikinya</option><option value="no">Saya tidak mau memperbaikinya</option></select></label>
+</div></fieldset>
+<button class="btn" id="go" type="button">Nilai kelayakan PC</button>
+<p id="err" role="alert"></p>
+</form>
+</section>
+ 
+<section class="card" id="p2" hidden aria-labelledby="tab2"></section>
+<section class="card" id="p3" hidden aria-labelledby="tab3"></section>
+ 
+<section id="about">
+<h2>Mengapa alat ini dibuat</h2>
+<p style="max-width:62ch;color:var(--mute)">Alat seperti PC Health Check hanya menjawab “kompatibel” atau “tidak”. Alat ini juga menjelaskan alasannya, membedakan masalah yang bisa diperbaiki dari yang permanen, dan menawarkan jalur selain upgrade atau beli baru.</p>
+<div class="three" style="margin-top:20px">
+<div><h3>Jejak fisik</h3><p>US PIRG memperkirakan hingga 400 juta komputer terancam menjadi limbah elektronik, sedangkan Canalys menaksir sekitar 240 juta. PC itu usang karena keputusan perangkat lunak, bukan karena rusak.</p></div>
+<div><h3>Ketergantungan vendor</h3><p>Pilihan umumnya hanya membayar pembaruan keamanan lanjutan atau membeli perangkat baru. Pemindahan fungsi menambah jalur ketiga: memakai ulang PC dengan perangkat lunak terbuka atau layanan lain.</p></div>
+<div><h3>Green computing</h3><p>Memanfaatkan perangkat yang ada sebelum menggantinya, dan mengutamakan standar terbuka, sejalan dengan peran ilmuwan komputer dalam efisiensi komputasi.</p></div>
+</div>
+<details><summary>Keterbatasan</summary>
+<ul>
+<li>Hasil bergantung pada ketepatan data yang Anda masukkan.</li>
+<li>Daftar prosesor yang didukung Windows 11 bisa berubah. Verifikasi dengan dokumentasi resmi Microsoft.</li>
+<li>Angka e-waste adalah estimasi sekunder dari kampanye dan analis, bukan pengukuran.</li>
+<li>Saran pemindahan fungsi bersifat umum dan belum menguji kompatibilitas aplikasi tertentu milik Anda.</li>
+<li>Penilaian hanya untuk PC desktop dan laptop yang menjalankan Windows 10. Parameter dibatasi pada prosesor, RAM, penyimpanan, TPM, Secure Boot, dan mode UEFI.</li>
+</ul></details>
+<details><summary>Daftar pustaka</summary>
+<ol>
+<li>US PIRG, “R.I.P. Windows 10 and the hundreds of millions of PCs that depended on it.” <a href="https://pirg.org/articles/r-i-p-windows-10-and-hundreds-of-millions-of-pcs-that-depended-on-it/" rel="noopener">pirg.org</a></li>
+<li>ITPro, “Windows 10 end of life could prompt torrent of e-waste as 240 million devices set for scrapheap.” <a href="https://www.itpro.com/software/windows/windows-10-end-of-life-could-prompt-torrent-of-e-waste-as-240-million-devices-set-for-scrapheap" rel="noopener">itpro.com</a></li>
+<li>ExtremeTech (via Yahoo), estimasi 1,54 miliar kg e-waste. <a href="https://tech.yahoo.com/computing/articles/loss-windows-10-support-could-170044769.html" rel="noopener">tech.yahoo.com</a></li>
+<li>SUSE, “Prepare your fleet for Windows 10 EOL with open optionality.” <a href="https://www.suse.com/c/prepare-your-fleet-for-windows-10-eol-with-open-optionality" rel="noopener">suse.com</a></li>
+<li>TechTarget, “The End of 10: How Linux could help Windows 10 PCs live on.” <a href="https://www.techtarget.com/enterprise-software/feature/The-End-of-10-How-Linux-could-help-Windows-10-PCs-live-on" rel="noopener">techtarget.com</a></li>
+<li>openSUSE News, “Cantillon lessons guide shift to open source.” <a href="https://news.opensuse.org/2025/09/15/cantillon-lessons-guide-shift-to-open-source" rel="noopener">news.opensuse.org</a></li>
+<li>Irish Times, “Inside the German state trying to break free from Microsoft.” <a href="https://www.irishtimes.com/business/2026/04/04/inside-the-german-state-trying-to-break-free-from-microsoft/" rel="noopener">irishtimes.com</a></li>
+</ol></details>
+</section>
+<footer>Proyek Akhir Pengantar Ilmu Komputer. Dosen pengampu: Herriyance, S.T., M.Kom. Tim: Johnathan Indrawan, Aqil Dhawi, M. Aqsa Naufal Lubis, Maxwell Jesman Simajuntak, Said Muhammad Nabil Makarim, Abi Nubli Ridhoi, Bayu Satya Pratama.</footer>
+</div>
+ 
+<script src="add.js"></script>
+</body>
+</html>
