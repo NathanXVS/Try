@@ -53,21 +53,72 @@
 //     return 0;
 // }
 
+// #include <iostream>
+// #include <cstdlib> //for screen
+// using namespace std;
+// int main(){
+//     string name, id;
+//     int age;
+//     cout<<"Insert your name: ";
+//     cin>>name;
+//     cout<<"Insert yout age: ";
+//     cin>>age;
+//     cout<<"Insert your ID: ";
+//     cin>>id;
+//     system("cls"); //clearscreen in C++
+//     cout<<"Name : "<<name<<endl;
+//     cout<<"ID   : "<<id<<endl;
+//     cout<<"Age  : "<<age<<endl;
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int x = 5;
+//     cout<<x<<endl;
+//     x += 2;
+//     cout<<x<<endl;
+//     x -= 2;
+//     cout<<x<<endl;
+//     x *= 8;
+//     cout<<x<<endl;
+//     x /= 10;
+//     cout<<x<<endl;
+//     x %= 20;
+//     cout<<x<<endl;
+//     x &= 2;
+//     cout<<x<<endl;
+//     x |= 1;
+//     cout<<x<<endl;
+//     x ^= 5;
+//     cout<<x<<endl;
+//     x >>= 2;
+//     cout<<x<<endl;
+//     x <<= 1;
+//     cout<<x<<endl;
+//     return 0;
+// }
+
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int x = 5, y = 2;
+//     cout<<(x == y)<<endl;
+//     cout<<(x != y)<<endl; //not equal
+//     cout<<(x > y)<<endl;
+//     cout<<(x < y)<<endl;
+//     cout<<(x >= y)<<endl;
+//     cout<<(x <= y)<<endl;
+//     return 0;
+// }
+
 #include <iostream>
-#include <cstdlib> //for screen
 using namespace std;
 int main(){
-    string name, id;
-    int age;
-    cout<<"Insert your name: ";
-    cin>>name;
-    cout<<"Insert yout age: ";
-    cin>>age;
-    cout<<"Insert your ID: ";
-    cin>>id;
-    system("cls"); //clearscreen in C++
-    cout<<"Name : "<<name<<endl;
-    cout<<"ID   : "<<id<<endl;
-    cout<<"Age  : "<<age<<endl;
+    int x = 5;
+    cout<<(x > 3 && x < 10)<<endl;
+    cout<<(x > 3 || x < 1)<<endl;
+    cout<<!(x < 1 && x > 2)<<endl;
     return 0;
 }
