@@ -117,7 +117,7 @@
 using namespace std;
 int main(){
     int score = 80;
-    string txt = "Score: " + to_string(score);
+    string txt = "Score: " + to_string(score); //To change the variable type into string
     cout<<txt;
     return 0;
 }
