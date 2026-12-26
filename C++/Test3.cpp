@@ -38,12 +38,48 @@
 //     return 0; 
 // }
 
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     int time = 22;
+//     string message = (time < 12) ? "Good morning"
+//     : (time < 18) ? "Good afternoon"
+//     : "Good evening";
+//     cout<<message;
+// }
+
 #include <iostream>
+#include <cstdlib>
 using namespace std;
 int main(){
-    int time = 22;
-    string message = (time < 12) ? "Good morning"
-    : (time < 18) ? "Good afternoon"
-    : "Good evening";
-    cout<<message;
+    int day;
+    system("cls");
+    cout<<"Day (1-7): ";
+    cin>>day;
+    switch(day){ //In pascal this is case of
+        case 1:
+            cout<<"Monday";
+            break; //To stop the program of case 1
+        case 2:
+            cout<<"Tuesday";
+            break;
+        case 3:
+            cout<<"Wednesday";
+            break;
+        case 4:
+            cout<<"Thursday";
+            break;
+        case 5:
+            cout<<"Friday";
+            break;
+        case 6:
+            cout<<"Saturday";
+            break;
+        case 7:
+            cout<<"Sunday";
+            break;
+        default: //Like else in the pascal
+            cout<<"Looking forward to the weekend"; 
+    }
+    return 0;
 }
