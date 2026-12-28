@@ -58,28 +58,61 @@ int main(){
                     cout<<"=======================================\n";
                     cout<<"----------A man with ambition----------\n";
                     cout<<"=======================================\n";
-                    string nameman1;
+                    string nameman;
                     cout<<"Now, what\'s your name? ";
                     cin.ignore(numeric_limits<streamsize>::max(), '\n');
-                    getline(cin, nameman1);
-                    cout<<"I\'m so proud of you "<<nameman1;
+                    getline(cin, nameman);
+                    cout<<"I\'m so proud of you "<<nameman;
                 } else if (option2 == 2){
                     system("cls");
                     cout<<"======================================\n";
                     cout<<"--------A man without ambition--------\n";
                     cout<<"======================================\n";
-                    string nameman2;
+                    string nameman;
                     cout<<"Uhm, what\'s your name? ";
                     cin.ignore(numeric_limits<streamsize>::max(), '\n');
-                    getline(cin, nameman2);
-                    cout<<"Find your own ambition, I know you can do it, "<<nameman2;
+                    getline(cin, nameman);
+                    cout<<"Find your own ambition, I know you can do it, "<<nameman;
                 } else{
                     system("cls");
                     cout<<"Do you even read it?";
                 }
             } else if (option1 == 2){
                 system("cls");
-                cout<<"still thinking about this...";
+                cout<<"=============================\n";
+                cout<<"-------You\'re a woman-------\n";
+                cout<<"=============================\n";
+                cout<<"Okay, do you have one or more objective to do with your life?\n";
+                cout<<"[1] Of course, I do\n";
+                cout<<"[2] No, I don\'t\n";
+                cout<<"-----------------------------\n";
+                int option2;
+                cout<<"Which is it? ";
+                cin>>option2;
+                if (option2 == 1){
+                    system("cls");
+                    cout<<"=============================\n";
+                    cout<<"------A woman with will------\n";
+                    cout<<"=============================\n";
+                    string namewoman;
+                    cout<<"What\'s your name? ";
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                    getline(cin, namewoman);
+                    cout<<"I\'m so proud of you, "<<namewoman;
+                } else if (option2 == 2){
+                    system("cls");
+                    cout<<"==============================\n";
+                    cout<<"-----A woman without will-----\n";
+                    cout<<"==============================\n";
+                    cout<<"Uhm, what\'s your name? ";
+                    string namewoman;
+                    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+                    getline(cin, namewoman);
+                    cout<<"I know it\'s hard to find it, but I keep supporting you. I know you can do it, "<<namewoman;
+                } else{
+                    system("cls");
+                    cout<<"Hey, are you cannot read?";
+                }
             } else{
                 system("cls");
                 cout<<"Hey, read it correctly";
