@@ -11,6 +11,7 @@ int main(){
     char menu;
     cout<<"[1] Odd or even"<<endl;
     cout<<"[2] Mini game"<<endl;
+    cout<<"[3] Half Triangle Shape\n";
     cout<<"-----------------------------"<<endl;
     cout<<"Please input the menu: ";
     cin>>menu;
@@ -116,6 +117,21 @@ int main(){
             } else{
                 system("cls");
                 cout<<"Hey, read it correctly";
+            }
+            break;
+        case '3':
+            system("cls");
+            int height;
+            cout<<"===================================\n";
+            cout<<"--------Half Triangle Shape--------\n";
+            cout<<"===================================\n";
+            cout<<"Input the height for the half triangle: ";
+            cin>>height;
+            for (int i = 1; i <= height; i++) {
+                for (int j = 1; j <= i; j++) {
+                    cout<<"*";
+                }
+                cout<<endl;
             }
             break;
         default:

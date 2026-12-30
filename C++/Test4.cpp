@@ -114,14 +114,29 @@
 //     return 0;
 // }
 
+// #include <iostream>
+// using namespace std;
+// int main(){
+//     for (int i = 1; i <= 3; i++) {
+//         for (int j = 1; j <= 3; j++) {
+//             cout<<i * j<<" ";
+//         }
+//         cout<<endl;
+//     }
+//     return 0;
+// }
+
 #include <iostream>
 using namespace std;
 int main(){
-    for (int i = 1; i <= 3; i++) {
-        for (int j = 1; j <= 3; j++) {
-            cout<<i * j<<" ";
-        }
-        cout<<endl;
+    int mynumbers[5] = {10, 20, 30, 40, 50}; //To call an array
+    for (int num : mynumbers) { //The foreach loop
+        cout<<num<<endl;
+    }
+    //You can also do it to string variable
+    string word = "Hello";
+    for (char c : word) {
+        cout<<c<<endl;
     }
     return 0;
 }
