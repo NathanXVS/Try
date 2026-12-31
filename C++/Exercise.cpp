@@ -148,7 +148,8 @@ int main(){
             cout<<"---------Shape---------\n";
             cout<<"=======================\n";
             cout<<"[1] Half Triangle\n";
-            cout<<"[2] ...\n";
+            cout<<"[2] Square\n";
+            cout<<"[3] ...\n";
             cout<<"-----------------------\n";
             int option;
             cout<<"What shape you want to run? ";
@@ -173,10 +174,26 @@ int main(){
                 }
             } else if (option == 2) {
                 system("cls");
-                cout<<"Still thinking about what\'s next";
+                cout<<"==========================\n";
+                cout<<"----------Square----------\n";
+                cout<<"==========================\n";
+                int side;
+                cout<<"Input the length of each side: ";
+                colorset(2);
+                cin>>side;
+                colorset(7);
+                for (int i = 1; i <= side; i++) {
+                    for (int j = 1; j <= side; j++) {
+                        cout<<"* ";
+                    }
+                    cout<<endl;
+                }
+            } else if (option == 3) {
+                system("cls");
+                cout<<"Still thinking about this...";
             } else {
                 system("cls");
-                cout<<"Is it stil another option?";
+                cout<<"Is there any option out of the given before?";
             }
             break;
         default:
