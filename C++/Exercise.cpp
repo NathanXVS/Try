@@ -17,6 +17,7 @@ int main(){
     cout<<"[1] Odd or even"<<endl;
     cout<<"[2] Mini game"<<endl;
     cout<<"[3] Shape\n";
+    cout<<"[4] Matrix\n";
     cout<<"-----------------------------"<<endl;
     cout<<"Please input the menu: ";
     colorset(11);
@@ -194,6 +195,43 @@ int main(){
             } else {
                 system("cls");
                 cout<<"Is there any option out of the given before?";
+            }
+            break;
+        case '4':
+            system("cls");
+            cout<<"==========================\n";
+            cout<<"----------Matrix----------\n";
+            cout<<"==========================\n";
+            int rows, columns;
+            cout<<"Input the rows: ";
+            colorset(11);
+            cin>>rows;
+            colorset(7);
+            cout<<"Input the columns: ";
+            colorset(11);
+            cin>>columns;
+            colorset(7);
+            int matrix[100][100];
+            cout<<endl;
+            for (int i = 1; i <= rows; i++) {
+                cout<<i<<" row\n";
+                for (int j = 1; j <= columns; j++) {
+                    cout<<"Input the "<<j<<" value: ";
+                    colorset(2);
+                    cin>>matrix[i][j];
+                    colorset(7);
+                }
+                cout<<endl;
+            }
+            cout<<endl;
+            for (int i = 1; i <= rows; i++) {
+                cout<<"[   ";
+                for (int j = 1; j <= columns; j++) {
+                    colorset(14);
+                    cout<<matrix[i][j]<<"   ";
+                    colorset(7);
+                }
+                cout<<"]\n";
             }
             break;
         default:
